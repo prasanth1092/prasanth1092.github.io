@@ -5,16 +5,20 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Prasanth Yalamanchili — research in algorithms, combinatorial optimization, and spectral graph theory.">
   <meta name="theme-color" content="#13263f">
-  <title>Prasanth Yalamanchili | Research & Teaching</title>
+  <title>About | Prasanth Yalamanchili</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#home">Prasanth Yalamanchili</a>
+      <a class="brand" href="index.html">Prasanth Yalamanchili</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#teaching">Teaching</a><a href="research_resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+        <a href="index.html" aria-current="page">About</a>
+        <a href="research.html">Research</a>
+        <a href="papers.html">Papers</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="resume.html">Résumé</a>
       </nav>
     </div>
   </header>
@@ -35,83 +39,20 @@
         <p class="background-paragraph">Prior to this, I completed my undergraduate degree in Computer Science at <a href="https://www.iitbbs.ac.in/">IIT Bhubaneswar</a> in 2019 and then worked at Deloitte USI for two years, from 2019 to 2021.</p>
         <p style="color: #b91c1c;"><strong>I am seeking postdoctoral or full-time positions starting from summer 2027.</strong></p>
       </section>
-      <section id="research" class="content-section">
-        <h2>Research</h2>
-        <ol class="main-research">
-          <li><article class="research-topic">
-          <h3>Algebraic Connectivity and Graph Augmentation</h3>
-          <p>We develop a new semidefinite programming relaxation with additional constraints and a rounding algorithm with provable approximation guarantees for maximizing algebraic connectivity through graph augmentation.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Edge Augmentation for Maximizing Algebraic Connectivity</em><br><span class="paper-venue">Under review at IPCO 2027</span> · <a href="https://arxiv.org/abs/2612.09517" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-        </article></li>
-          <li><article class="research-topic">
-          <h3>Structure-Preserving Feature Selection and Graph Augmentation</h3>
-          <p>We develop algorithms that select a small subset of columns from high-dimensional data matrices, with approximation error measured under multiple matrix norms. We connect this column selection problem to graph augmentation, where edges are added to optimize effective resistance metrics.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Graph Augmentation for Minimizing Effective Resistances using Column Subset Selection</em><br><span class="paper-venue">ITCS 2027</span> · <a href="papers/itcs-2027-resistance-metrics-full-version.pdf" target="_blank" rel="noopener noreferrer">Full version (PDF)</a></p>
-        </article></li>
-          <li><article class="research-topic">
-          <h3>Probabilistic Connectivity and Network Robustness</h3>
-          <p>We study how adding edges can improve worst-case connectivity in probabilistic networks. Using tools from percolation theory, we analyze networks under stochastic failures and design clustering-based algorithms with connectivity guarantees.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Optimizing Probabilistic Propagation in Graphs by Adding Edges</em><br><span class="paper-venue">ITCS 2027</span> · <a href="https://arxiv.org/abs/2407.02624" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-        </article></li>
-          <li><article class="research-topic">
-          <h3>Effective Resistance and Network Efficiency</h3>
-          <p>We develop clustering-based edge-augmentation algorithms to minimize the Kirchhoff index, a spectral measure of network efficiency. This work connects effective resistance, random walks, and network flows.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Clustering-Based Edge Augmentation for Minimizing the Kirchhoff Index</em><br><span class="paper-venue">AISTATS 2026</span> · <a href="https://proceedings.mlr.press/v300/yalamanchili26a.html" target="_blank" rel="noopener noreferrer">PMLR</a></p>
-        </article></li>
-        </ol>
-      </section>
-      <section id="papers" class="content-section">
-        <h2>Papers</h2>
-        <ul class="paper-list">
-          <li>
-            <span>Graph Augmentation for Minimizing Effective Resistances using Column Subset Selection</span>
-            <span class="paper-details"><strong>ITCS 2027</strong> · <a href="papers/itcs-2027-resistance-metrics-full-version.pdf" target="_blank" rel="noopener noreferrer">Full version (PDF)</a></span>
-          </li>
-          <li>
-            <span>Optimizing Probabilistic Propagation in Graphs by Adding Edges</span>
-            <span class="paper-details"><strong>ITCS 2027</strong> · <a href="https://arxiv.org/abs/2407.02624" target="_blank" rel="noopener noreferrer">arXiv</a></span>
-          </li>
-          <li>
-            <span>Clustering-Based Edge Augmentation for Minimizing the Kirchhoff Index</span>
-            <span class="paper-details"><strong>AISTATS 2026</strong> · <a href="https://proceedings.mlr.press/v300/yalamanchili26a.html" target="_blank" rel="noopener noreferrer">PMLR</a></span>
-          </li>
-          <li>
-            <span>Edge Augmentation for Maximizing Algebraic Connectivity</span>
-            <span class="paper-details"><strong>Under review at IPCO 2027</strong> · <a href="https://arxiv.org/abs/2612.09517" target="_blank" rel="noopener noreferrer">arXiv</a></span>
-          </li>
-        </ul>
-      </section>
-      <section id="other-interests" class="content-section">
-        <h2>Other Interests</h2>
-        <article class="research-topic">
-          <h3>Recommendation Systems and Streaming Data</h3>
-          <p>We have investigated recommendation algorithms for sparse, evolving user-item interactions, exploring matrix completion and compressed sensing techniques for streaming data.</p>
-        </article>
-        <article class="research-topic">
-          <h3>Cryptography and Privacy-Preserving Machine Learning</h3>
-          <p>We have also explored blockchain security and the BFV fully homomorphic encryption scheme for privacy-preserving machine learning, including techniques for efficient polynomial and modular multiplication.</p>
-        </article>
-      </section>
-      <section id="teaching" class="content-section">
-        <h2>Teaching</h2>
-        <p>I have served as a teaching assistant for the following courses:</p>
-        <ul class="teaching-courses">
-          <li>Graduate Algorithms</li>
-          <li>Advanced Algorithms</li>
-          <li>Theory of Machine Learning</li>
-          <li>Probability and Statistics</li>
-          <li>Introduction to Data Science</li>
-          <li>Introduction to Programming</li>
-        </ul>
-        <p>My responsibilities included creating lecture content, homework assignments, and exams; teaching selected lectures; leading lab sessions; holding office hours; and grading.</p>
-      </section>
-      <section id="cv" class="content-section">
-        <h2>Résumé</h2>
-        <p><a href="research_resume.pdf" target="_blank" rel="noopener noreferrer">View my research résumé (PDF)</a></p>
-      </section>
     </div>
   </main>
   <footer><div class="container footer-row"><span>© <span id="year">2026</span> Prasanth Yalamanchili</span><a href="https://github.com/prasanth1092" target="_blank" rel="noopener noreferrer">GitHub</a></div></footer>
+  <script>
+    const legacyPages = new Map([
+      ['#research', 'research.html'],
+      ['#other-interests', 'research.html#other-interests'],
+      ['#papers', 'papers.html'],
+      ['#teaching', 'teaching.html'],
+      ['#cv', 'resume.html'],
+    ]);
+    const legacyPage = legacyPages.get(window.location.hash);
+    if (legacyPage) window.location.replace(legacyPage);
+  </script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

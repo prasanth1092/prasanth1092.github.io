@@ -23,3 +23,31 @@
 .paper-details::before {
   content: " — ";
 }
+
+.site-header nav a[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.site-page {
+  max-width: 850px;
+  padding-top: 60px;
+  padding-bottom: 70px;
+}
+
+.site-page h1 {
+  margin: 0 0 20px;
+  font: 700 29px/1.3 Georgia, serif;
+}
+
+@media (max-width: 640px) {
+  .site-page {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  .site-page h1 {
+    font-size: 26px;
+  }
+}
