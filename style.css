@@ -15,13 +15,27 @@
 
 .main-research{margin:0;padding-left:25px}.main-research>li{padding-left:8px;margin-bottom:28px}.main-research>li:last-child{margin-bottom:0}.main-research>li::marker{font-weight:700;color:var(--accent)}.main-research .research-topic{margin:0;padding:0;border:0}
 
+.paper-list {
+  padding-left: 0;
+}
+
+.paper-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
+  gap: 16px;
+  padding-left: 0;
+}
+
 .paper-details {
   color: var(--muted);
   font-size: 15px;
+  text-align: right;
 }
 
-.paper-details::before {
-  content: " — ";
+@media (min-width: 641px) {
+  .paper-details a {
+    white-space: nowrap;
+  }
 }
 
 .site-header nav a[aria-current="page"] {
