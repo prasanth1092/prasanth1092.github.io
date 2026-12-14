@@ -26,27 +26,33 @@
     <div class="academic-content">
       <section id="research" class="content-section">
         <h1>Research</h1>
+        <p>If we can add only a few connections to an existing network, where should we put them? A single new road can give many travelers an alternative route. Similarly, adding one link to a communication network can help a message reach people far beyond the link’s endpoints.</p>
+        <p>I study this problem, known as <em>graph augmentation</em>, under different measures of connectivity. Many of these problems are NP-hard, so my collaborators and I develop polynomial-time approximation algorithms with provable guarantees.</p>
         <ol class="main-research">
           <li><article class="research-topic">
-          <h3>Algebraic Connectivity and Graph Augmentation</h3>
-          <p>We develop a new semidefinite programming relaxation with additional constraints and a rounding algorithm with provable approximation guarantees for maximizing algebraic connectivity through graph augmentation.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Edge Augmentation for Maximizing Algebraic Connectivity</em><br><span class="paper-venue">Under review at IPCO 2027</span> · <a href="https://arxiv.org/abs/2612.09517" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-        </article></li>
+            <h3>Improving Algebraic Connectivity</h3>
+            <p>How quickly can a group of agents reach consensus if each agent exchanges information only with its neighbors? A key quantity governing the convergence rate is <em>algebraic connectivity</em>, the second-smallest eigenvalue of the graph Laplacian. We study which edges to add to maximize it.</p>
+            <p>We show that the standard convex relaxation can substantially overestimate what any choice of edges can achieve. We introduce a stronger semidefinite relaxation and develop a deterministic rounding algorithm that uses ideas from spectral graph sparsification.</p>
+            <p class="associated-paper"><strong>Paper:</strong> <em>Edge Augmentation for Maximizing Algebraic Connectivity</em><br><span class="paper-venue">Under review at IPCO 2027</span> · <a href="https://arxiv.org/abs/2612.09517" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+          </article></li>
           <li><article class="research-topic">
-          <h3>Structure-Preserving Feature Selection and Graph Augmentation</h3>
-          <p>We develop algorithms that select a small subset of columns from high-dimensional data matrices, with approximation error measured under multiple matrix norms. We connect this column selection problem to graph augmentation, where edges are added to optimize effective resistance metrics.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Graph Augmentation for Minimizing Effective Resistances using Column Subset Selection</em><br><span class="paper-venue">ITCS 2027</span> · <a href="itcs27-resistance.pdf" target="_blank" rel="noopener noreferrer">Full version (PDF)</a></p>
-        </article></li>
+            <h3>Making Information Spread More Reliably</h3>
+            <p>In the independent cascade model, each edge transmits a message with a given probability. For each source and each destination, we consider the probability that a message travels from one to the other. We choose new edges to make the smallest of these probabilities as large as possible.</p>
+            <p>A single edge can create many overlapping paths, so the chances that these paths succeed are interdependent. We show that a good choice of edges induces clusters in a metric derived from connection probabilities. We combine this structure with correlation inequalities from percolation theory to design approximation algorithms.</p>
+            <p class="associated-paper"><strong>Paper:</strong> <em>Optimizing Probabilistic Propagation in Graphs by Adding Edges</em><br><span class="paper-venue">ITCS 2027</span> · <a href="https://arxiv.org/abs/2407.02624" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+          </article></li>
           <li><article class="research-topic">
-          <h3>Probabilistic Connectivity and Network Robustness</h3>
-          <p>We study how adding edges can improve worst-case connectivity in probabilistic networks. Using tools from percolation theory, we analyze networks under stochastic failures and design clustering-based algorithms with connectivity guarantees.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Optimizing Probabilistic Propagation in Graphs by Adding Edges</em><br><span class="paper-venue">ITCS 2027</span> · <a href="https://arxiv.org/abs/2407.02624" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-        </article></li>
+            <h3>Reducing Average Effective Resistance</h3>
+            <p>Imagine replacing each edge of a graph with a resistor. The <em>effective resistance</em> between two vertices accounts for all the paths that current can take between them. Even a new edge that leaves the shortest path unchanged can lower the resistance by giving current another route.</p>
+            <p>We study how to add edges to minimize the Kirchhoff index, which is proportional to the average effective resistance across all pairs of vertices for a fixed network size. We develop an approximation algorithm that groups vertices by resistance distance using a variant of <em>k</em>-median with penalties.</p>
+            <p class="associated-paper"><strong>Paper:</strong> <em>Clustering-Based Edge Augmentation for Minimizing the Kirchhoff Index</em><br><span class="paper-venue">AISTATS 2026</span> · <a href="https://proceedings.mlr.press/v300/yalamanchili26a.html" target="_blank" rel="noopener noreferrer">PMLR</a></p>
+          </article></li>
           <li><article class="research-topic">
-          <h3>Effective Resistance and Network Efficiency</h3>
-          <p>We develop clustering-based edge-augmentation algorithms to minimize the Kirchhoff index, a spectral measure of network efficiency. This work connects effective resistance, random walks, and network flows.</p>
-          <p class="associated-paper"><strong>Paper:</strong> <em>Clustering-Based Edge Augmentation for Minimizing the Kirchhoff Index</em><br><span class="paper-venue">AISTATS 2026</span> · <a href="https://proceedings.mlr.press/v300/yalamanchili26a.html" target="_blank" rel="noopener noreferrer">PMLR</a></p>
-        </article></li>
+            <h3>From Graph Augmentation to Column Subset Selection</h3>
+            <p>Reducing average resistance can still leave some pairs of vertices poorly connected. In follow-up work, we study both the average resistance and the <em>resistance diameter</em>, the largest effective resistance between any two vertices.</p>
+            <p>Using Schur complements of the grounded graph Laplacian, we translate both problems into a question about matrices. How well can a small subset of columns represent all the columns? For the ℓ<sub>∞</sub> objective, which measures the worst approximation error across columns, we give the first constant-factor approximation algorithm using local search.</p>
+            <p class="associated-paper"><strong>Paper:</strong> <em>Graph Augmentation for Minimizing Effective Resistances using Column Subset Selection</em><br><span class="paper-venue">ITCS 2027</span> · <a href="itcs27-resistance.pdf" target="_blank" rel="noopener noreferrer">Full version (PDF)</a></p>
+          </article></li>
         </ol>
       </section>
       <section id="other-interests" class="content-section">
